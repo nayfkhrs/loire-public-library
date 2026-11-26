@@ -1,0 +1,6 @@
+{
+  "name": "Loire Public Library",
+  "description": "Discover Stories, Explore Knowledge. An integrated digital public library portal for literary e-books, digital magazines, and local history & cultural archives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
